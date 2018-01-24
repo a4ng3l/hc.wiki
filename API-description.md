@@ -1,5 +1,3 @@
-# API end-points
-
 ## Gateway
 
 ### Retrieving Gateway details by MAC address
@@ -21,3 +19,4 @@ End-point description
 |End point |Method |Returns|
 |---------|--------|------|
 |/gateways/[id]/commands/[cmdid, action, sent, result, submissiontime, gwid]| POST | OK / NOK |
+|/gateways/[id]/commands/| GET| action, cmdid |
