@@ -2,8 +2,6 @@
 
 ### Retrieving Gateway details by MAC address
 
-End-point description
-
 |End point |Method |Returns|
 |---------|--------|------|
 |/gateways/[mac address]| GET | MAC Address, Account, Gateway ID, User ID, RTPIP ID|
@@ -13,8 +11,6 @@ End-point description
 Used in polling_svr to retrieve the gateway details before handling commands.
 
 ### Sending command to a Gateway
-
-End-point description
 
 |End point |Method |Returns| Description |
 |---------|--------|------|--------------|
