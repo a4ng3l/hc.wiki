@@ -9,3 +9,6 @@ https://maven.apache.org/download.cgi
 
 Install Maven
 https://www.vultr.com/docs/how-to-install-apache-maven-on-ubuntu-16-04
+
+Install & configure the Eclipse plugins
+http://www.vogella.com/tutorials/EclipseMaven/article.html
